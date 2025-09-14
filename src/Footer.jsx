@@ -1,0 +1,14 @@
+import React from 'react'
+
+const Footer = () => {
+  return (
+   <footer className="footer">
+      <div className="footer-content">
+        <p>&copy; 2025 My Website. All rights reserved.</p>
+        <p>Made with React and vite</p>
+      </div>
+    </footer>
+  )
+}
+
+export default Footer
